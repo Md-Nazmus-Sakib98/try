@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Service</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+</head>
+<body class="bg-[#41FF6B1A]">
+    <div class="nav  min-h-[50px] flex justify-between items-center">
+        <div class="left flex">
+            <div class="img h-[50px] w-[50px] ">            <img src="./logo.png" alt=""></div>
+            <div> <h2>Emergency <br> Service</h2></div>
+        </div>
+        <div class="right"> 
+                <div class="flex gap-5 bg-white p-4 rounded-md items-center">
+  <!-- Heart Section -->
+  <div class="flex items-center gap-1 bg-green-50 px-3 py-1 rounded-full text-sm">
+    <span id="Display-count">0</span>
+    <span><img class="h-[20px] w-[20px]" src="./heart.png" alt=""></span>
+  </div>
+
+  <!-- Coin Section -->
+  <div class="flex items-center gap-1 bg-green-50 px-3 py-1 rounded-full text-sm">
+    <span id="coinCount">100</span>
+    <span><img class="h-[20px] w-[20px]" src="./coin.png" alt="">
+    </span>
+  </div>
+
+  <!-- Copy Button -->
+  <button id="copy-count" class="bg-green-600 hover:bg-green-700 text-white px-4 py-1.5 rounded-full text-sm ">
+     Copy
+  </button>
+</div>
+
+        </div>
+    
+    </div>
+
+     <div class="flex flex-col justify-center items-center bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223] p-8 text-white">
+        <img class="h-[92px] w-[92px]" src="./logo.png" alt="">
+        
+        <h1>Emergency Service Directory</h1>
+        <p>Government Emergency Services at Your Fingertip - A Project by  Government of the People's Republic of Bangladesh</p>
+     </div>
+
+<!-- grid section -->
+<div class="flex flex-wrap gap-6"> 
+<div class="grid  gap-10 grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
+    <div class="w-64 p-4 bg-white rounded-xl shadow relative mt-10 bg-[]">
+
+      <div class=" flex justify-between items-center mb-4">
+       <img class="h-[32px] w-[32px]" src="./emergency.png" alt="">
+    
+      <button class="Ambulance-btn" title="Add to favorites" aria-label="Add to favorites">
+       <i class="fa-solid fa-heart "></i>
+      </button>
+      </div>
+    <div class="mb-2">
+      <h2 class="titlebtn text-lg font-bold">National Emergency Number</h2><br>
+     <p id="call-para-1" class="text-sm text-gray-500">National Emergency</p>
+      </div>
+      <div class="text-2xl font-bold text-gray-900 mb-2">999</div>
+      <div class="inline-block text-xs text-white bg-gray-300 px-2 py-0.5 rounded-full mb-4">All</div>
+
+    <div class="flex items-center gap-2">
+    <button class="copy-btn flex-1 border border-gray-300 px-3 py-1 rounded text-gray-700 text-sm hover:bg-gray-100">
+      <i class="fa-solid fa-copy copy-btn"></i>Copy
+    </button>
+      <button class="callButton flex-1 bg-green-600 text-white px-3 py-1 rounded text-sm flex items-center justify-center hover:bg-green-700">
+      <i class="fa-solid fa-phone mr-4"></i>Call
+    </button>
+    </div>
+  </div>
+    <div class="w-64 p-4 bg-white rounded-xl shadow relative mt-10 bg-[]">
+
+      <div class="flex justify-between items-center mb-4">
+       <img class="h-[32px] w-[32px]" src="./police.png " alt="">
+    
+      <button class="Ambulance-btn" title="Add to favorites" aria-label="Add to favorites">
+       <i class="fa-solid fa-heart "></i>
+      </button>
+      </div>
+
+    <div class="mb-2">
+      <h2 class="titlebtn text-lg font-bold">Police Helpline <br> Number</h2><br>
+     <p class="text-sm text-gray-500">Police </p>
+      </div>
+      <div class="text-2xl font-bold text-gray-900 mb-2">999</div>
+      <div class="inline-block text-xs text-white bg-gray-300 px-2 py-0.5 rounded-full mb-4">Police</div>
+
+    <div class="flex items-center gap-2">
+     <button  class="copy-btn flex-1 border border-gray-300 px-3 py-1 rounded text-gray-700 text-sm hover:bg-gray-100">
+      <i class="fa-solid fa-copy copy-btn"></i>Copy
+    </button>
+      <button class="callButton flex-1 bg-green-600 text-white px-3 py-1 rounded text-sm flex items-center justify-center hover:bg-green-700">
+      <i class="fa-solid fa-phone mr-4"></i>Call
+    </button>
+    </div>
+  </div>
+    <div class="w-64 p-4 bg-white rounded-xl shadow relative mt-10 bg-[]">
+
+      <div class="flex justify-between items-center mb-4">
+       <img class="h-[32px] w-[32px]" src="./fire-service.png" alt="">
+    
+      <button class="Ambulance-btn" title="Add to favorites" aria-label="Add to favorites">
+       <i class="fa-solid fa-heart "></i>
+      </button>
+      </div>
+
+    <div class="mb-2">
+      <h2 class="titlebtn text-lg font-bold"> Fire Service <br> Number</h2><br>
+     <p class="text-sm text-gray-500">National Emergency</p>
+      </div>
+      <div class="text-2xl font-bold text-gray-900 mb-2">999</div>
+      <div class="inline-block text-xs text-white bg-gray-300 px-2 py-0.5 rounded-full mb-4">Fire</div>
+
+    <div class="flex items-center gap-2">
+     <button class="copy-btn flex-1 border border-gray-300 px-3 py-1 rounded text-gray-700 text-sm hover:bg-gray-100">
+      <i class="fa-solid fa-copy copy-btn"></i>Copy
+    </button>
+      <button class="callButton flex-1 bg-green-600 text-white px-3 py-1 rounded text-sm flex items-center justify-center hover:bg-green-700">
+      <i class="fa-solid fa-phone mr-4"></i>Call
+    </button>
+    </div>
+  </div>
+    <div class="w-64 p-4 bg-white rounded-xl shadow relative mt-10 bg-[]">
+
+      <div class="flex justify-between items-center mb-4">
+       <img class="h-[32px] w-[32px]" src="./emergency.png" alt="">
+    
+      <button class="Ambulance-btn" title="Add to favorites" aria-label="Add to favorites">
+       <i class="fa-solid fa-heart "></i>
+      </button>
+      </div>
+
+    <div class="mb-2">
+      <h2 class="titlebtn text-lg font-bold">Ambulance Service </h2> <br>
+     <p class="text-sm text-gray-500"> Ambulance</p>
+      </div>
+      <div class="text-2xl font-bold text-gray-900 mb-2">999</div>
+      <div class="inline-block text-xs text-white bg-gray-300 px-2 py-0.5 rounded-full mb-4">All</div>
+
+    <div class="flex items-center gap-2">
+     <button class="copy-btn flex-1 border border-gray-300 px-3 py-1 rounded text-gray-700 text-sm hover:bg-gray-100">
+      <i class="fa-solid fa-copy copy-btn"></i>Copy
+    </button>
+      <button class="callButton flex-1 bg-green-600 text-white px-3 py-1 rounded text-sm flex items-center justify-center hover:bg-green-700">
+      <i class="fa-solid fa-phone mr-4"></i>Call
+    </button>
+    </div>
+  </div>
+    <div class="w-64 p-4 bg-white rounded-xl shadow relative mt-10 bg-[]">
+
+      <div class="flex justify-between items-center mb-4">
+       <img class="h-[32px] w-[32px]" src="./brac.png" alt="">
+  
+      <button class="Ambulance-btn" title="Add to favorites" aria-label="Add to favorites">
+       <i class="fa-solid fa-heart "></i>
+      </button>
+      </div>
+
+    <div class="mb-2">
+      <h2 class="titlebtn text-lg font-bold"> Women & Child Helpline Number</h2>
+     <p class="text-sm text-gray-500">National Emergency</p>
+      </div>
+      <div class="text-2xl font-bold text-gray-900 mb-2">999</div>
+      <div class="inline-block text-xs text-white bg-gray-300 px-2 py-0.5 rounded-full mb-4">All</div>
+
+    <div class="flex items-center gap-2">
+     <button class="copy-btn flex-1 border border-gray-300 px-3 py-1 rounded text-gray-700 text-sm hover:bg-gray-100">
+      <i class="fa-solid fa-copy copy-btn"></i>Copy
+    </button>
+      <button class="flex-1 bg-green-600 text-white px-3 py-1 rounded text-sm flex items-center justify-center hover:bg-green-700">
+      <i class="fa-solid fa-phone mr-4"></i>Call
+    </button>
+    </div>
+  </div>
+    <div class="w-64 p-4 bg-white rounded-xl shadow relative mt-10 bg-[]">
+
+      <div class="flex justify-between items-center mb-4">
+       <img class="h-[32px] w-[32px]" src="./emergency.png" alt="">
+    
+      <button class="Ambulance-btn" title="Add to favorites" aria-label="Add to favorites">
+       <i class="fa-solid fa-heart "></i>
+      </button>
+      </div>
+
+    <div class="mb-2">
+      <h2 class="titlebtn text-lg font-bold">Anti Corruption <br>Number</h2>
+     <p class="text-sm text-gray-500">National Emergency</p>
+      </div>
+      <div class="hotlineNumber text-2xl font-bold text-gray-900 mb-2">999</div>
+      <div class="inline-block text-xs text-white bg-gray-300 px-2 py-0.5 rounded-full mb-4">All</div>
+
+    <div class="flex items-center gap-2">
+     <button class="copy-btn flex-1 border border-gray-300 px-3 py-1 rounded text-gray-700 text-sm hover:bg-gray-100">
+      <i class="fa-solid fa-copy copy-btn"></i>Copy
+    </button>
+      <button class="flex-1 bg-green-600 text-white px-3 py-1 rounded text-sm flex items-center justify-center hover:bg-green-700">
+      <i class="fa-solid fa-phone mr-4"></i>Call
+    </button>
+    </div>
+  </div>
+
+
+</div>
+
+
+    
+
+  <!-- 📜 Call History Section -->
+  <div id="aside" class="h-screen overflow-hidden flex flex-col callHistory w-full md:w-72 bg-white shadow-lg rounded-lg p-4 mt-10 mx-auto">
+    <div class="flex justify-between items-center mb-4">
+      <h3 class="text-lg font-semibold">Call History</h3>
+            <ul id="callHistoryList" class="space-y-3 max-h-96 overflow-y-auto">
+      <!-- Dynamic call history items will be inserted here -->
+    </ul>
+      <button onclick="clearCallHistory()" id="clearBtn" class=" text-sm bg-green-500 text-white px-3 py-1 rounded hover:bg-green-600">Clear</button>
+      
+    </div>
+    <div id="historyContainer" ><ul  class="flex-1 rounded gap-2 bg-slate-300 overflow-y-auto p-4 " id="call1"></ul></div>
+ 
+  </div>
+
+<script src="./script.js"></script>
+<script src="./index.js"></script>
+</body>
+</html>
